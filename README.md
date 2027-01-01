@@ -116,15 +116,22 @@ report (`reports/cleaning_log.md`). In short:
 
 ## The five charts
 
-| File | What it shows |
-|---|---|
-| `charts/01_national_trend.png` | National unemployment for all workers, youth and graduates, 2017-18 to 2023-24 |
-| `charts/02_state_ranking_2023_24.png` | Every state and UT ranked by unemployment rate in 2023-24, coloured by region |
-| `charts/03_graduates_vs_all.png` | Graduate unemployment against overall unemployment, one dot per state, 2022-23 |
-| `charts/04_change_2019_to_2024.png` | How much each state's rate changed since before the pandemic |
-| `charts/05_heatmap_state_year.png` | The whole panel at once: 35 states x 7 years, with gaps visible in white |
+**1. The national trend.** Unemployment for all workers, for youth, and for graduates.
+![National unemployment for all workers, youth and graduates](charts/01_national_trend.png)
 
----
+**2. Every state ranked, 2023-24.** Coloured by region.
+![Unemployment rate by state and union territory, 2023-24](charts/02_state_ranking_2023_24.png)
+
+**3. Graduates against everyone else, 2022-23.** One dot per state; the dashed line is
+where graduates would sit if they did no worse than other workers. Every dot is above it.
+![Graduate unemployment against overall unemployment by state](charts/03_graduates_vs_all.png)
+
+**4. Change since 2019-20.** Green where unemployment fell, red where it rose.
+![Change in unemployment rate by state, 2019-20 to 2023-24](charts/04_change_2019_to_2024.png)
+
+**5. The whole panel.** 35 states and union territories by 7 years; white cells are
+years with no published figure.
+![Heatmap of unemployment rate by state and year](charts/05_heatmap_state_year.png)
 
 ## What this data cannot tell you
 
